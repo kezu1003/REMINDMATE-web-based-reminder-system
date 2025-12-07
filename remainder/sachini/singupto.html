@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RemindMate - Sign Up</title>
+    <link rel="stylesheet" href="style.css">
+    <script defer src="java.js"></script>
+    <style>
+        .cont, .set, .imgs {
+            display: flex;
+            justify-content: space-between;
+        }
+        .cont {
+            width: 170px;
+            margin-top: 50px;
+        }
+        .set {
+            width: 400px;
+            gap: 100px;
+        }
+        .imgs {
+            width: 300px;
+            margin-top: 30px;
+        }
+        .pics {
+            margin-left: 100px;
+            margin-top: 1px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#">
+                    <img src="RemindMate Logo.png" alt="Remindmate Logo" width="100px" height="100px">
+                </a>
+            </div>
+            <h1 id="brand-name">REMINDMATE</h1>
+            <div class="nav-buttons">
+                <a href="login1.html"><button type="button" class="btn-log">Log in</button></a><button type="button" class="btn-get">Get Started</button>  
+            </div> 
+        </div>
+        <div class="nav-bar">
+            <a class="active" href="index.html">Home</a>|
+            <a href="index.php">Reminder</a>|
+            <a href="contact.html">contact</a>|
+            <a href="about.html">About Us</a>
+        </div>
+    </header>
+    <main>
+        <div class="container">
+            <p align="center" style="font-size: 50px; font-family: Georgia, 'Times New Roman', Times, serif;"><u>Site Registration</u></p><br>
+            <div class="cont">
+                <div>
+                      <img src="sing.png" width="100px" height="100px" style="background-color: silver;">
+                </div>
+                <div>
+                      <h4><a href="$">log in</a></h4><br>
+                      <h3>Sign up</h3>
+                </div>
+            </div>
+            <p style="color:purple;">Come join our community! Let's set up your account.</p>
+            <p style="color:purple;">Already have one?</p><br><br>
+
+            <form id="registrationForm" action="php.php" method="POST">
+                <div class="form-group">
+                    <div class="form">
+                        <label for="first_name"><b>First Name:</b></label>
+                        <input type="text" id="first_name" name="first_name" required>
+                    </div>
+                    <div class="form">
+                        <label for="last_name"><b>Last Name:</b></label>
+                        <input type="text" id="last_name" name="last_name" required>
+                    </div>
+                </div>
+
+                <label for="dob"><b>Date of Birth:</b></label>
+                <input type="date" id="dob" name="dob" required><br>
+
+                <label for="phone"><b>Contact Number:</b></label>
+                <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" size="50px" required><br>
+
+                <div class="set">
+                    <div>
+                        <label for="address"><b>Address:</b></label>
+                        <input type="text" id="line1" name="line1" placeholder="Line 1" required><br>
+                        <input type="text" id="line2" name="line2" placeholder="Line 2" required><br>
+                        <input type="text" id="city" name="city" placeholder="City/Town" required><br>
+                        <input type="text" id="postal" name="postal" placeholder="Postal Code" required><br>
+                    </div>
+                    <div>
+                        <label for="gender"><b>Gender:</b></label><br>
+                        <input type="radio" id="male" name="gender" value="Male"> Male
+                        <input type="radio" id="female" name="gender" value="Female" required> Female<br><br>
+
+                        <label for="country"><b>Country:</b></label>
+                        <input type="text" id="country" name="country" size="50px" required>
+                    </div>
+                </div>
+
+                <div class="imgs">
+                    <div>
+                        <label for="email"><b>Email:</b></label>
+                        <input type="email" id="email" name="email" required><br>
+
+                        <label for="password"><b>Password:</b></label>
+                        <input type="password" id="password" name="password" minlength="8" required>
+                        <p style="color: red;">Minimum 8 characters</p>
+
+                        <label for="confirm_password"><b>Re-Enter Password:</b></label>
+                        <input type="password" id="confirm_password" name="confirm_password" required><br>
+
+                        <!-- Submit button -->
+                        <button type="submit" class="login-btn">Sign Up</button>
+                    </div>
+                    <div class="pics">
+                        <img src="back1.jpeg" style="width: 400px;" height="300px">
+                    </div>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <footer>
+        <h2>REMINDMATE</h2>
+
+        <nav>
+            <a href="contact.html">Contact</a> |
+            <a href="privacy & policy.html">privacy & policy</a> |
+            <a href="Terms&condition.html">Term & Condition</a>
+        </nav>
+        <p>&copy;2024 Remindmate.All rights reserved</p>
+
+    </footer>
+</body>
+</html>
